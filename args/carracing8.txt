@@ -1,0 +1,54 @@
+Training Parameters:
+Argument: total_timesteps: 100000
+Argument: env_name: CarRacing-v3
+Argument: save_model_prefix: carracing8
+Argument: render_mode: rgb_array
+Argument: load_model: None
+Argument: video_filename: None
+Argument: video_timesteps: 10000
+Argument: policy: CnnPolicy
+Argument: model_class: PPO
+Argument: num_envs: 1
+Argument: num_frames: 1
+Argument: grayscale: False
+Argument: resize: True
+Argument: use_subproc: False
+Argument: seed: None
+Using seed: 843824360
+
+Training Parameters:
+Argument: total_timesteps: 100000
+Argument: env_name: CarRacing-v3
+Argument: save_model_prefix: carracing8
+Argument: render_mode: rgb_array
+Argument: load_model: None
+Argument: video_filename: None
+Argument: video_timesteps: 10000
+Argument: policy: CnnPolicy
+Argument: model_class: PPO
+Argument: num_envs: 1
+Argument: num_frames: 4
+Argument: grayscale: False
+Argument: resize: True
+Argument: use_subproc: False
+Argument: seed: 843824360
+Using seed: 843824360
+
+Training Parameters:
+Argument: total_timesteps: 100000
+Argument: env_name: CarRacing-v3
+Argument: save_model_prefix: carracing8
+Argument: render_mode: rgb_array
+Argument: load_model: None
+Argument: video_filename: None
+Argument: video_timesteps: 10000
+Argument: policy: CnnPolicy
+Argument: model_class: PPO
+Argument: num_envs: 4
+Argument: num_frames: 4
+Argument: grayscale: False
+Argument: resize: True
+Argument: use_subproc: False
+Argument: seed: 843824360
+Using seed: 843824360
+

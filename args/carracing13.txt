@@ -1,0 +1,19 @@
+Training Parameters:
+Argument: total_timesteps: 200000
+Argument: env_name: CarRacing-v3
+Argument: save_model_prefix: carracing13
+Argument: render_mode: rgb_array
+Argument: load_model: None
+Argument: video_filename: None
+Argument: video_timesteps: 10000
+Argument: policy: CnnPolicy
+Argument: model_class: PPO
+Argument: num_envs: 1
+Argument: num_frames: 4
+Argument: grayscale: False
+Argument: resize: None
+Argument: use_subproc: False
+Argument: seed: None
+Argument: buffer_size: None
+Using seed: 51993146
+
